@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- -----------Favicon -->
+  <link rel="icon" type="image/x-icon" href="./Assets/favicon.ico" />
+
   <!-- ─── SEO Meta Tags ─── -->
   <title>Musab Raza — Frontend Developer | React & JavaScript Specialist</title>
   <meta name="description" content="Hi, I'm Musab Raza — a passionate frontend developer from Karachi, Pakistan. I build clean, responsive, and modern web experiences with React, JavaScript, and Tailwind CSS." />
@@ -23,7 +26,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Musab Raza — Frontend Developer" />
   <meta name="twitter:description" content="React & JavaScript developer crafting modern web experiences from Karachi." />
-
+  <meta name="twitter:image" content="https://musabraza.dev/og-image.jpg" />
   <!-- ─── Structured Data ─── -->
   <script type="application/ld+json">
   {
@@ -770,81 +773,76 @@
         </div>
       </div>
 
-      <!-- Profile Card — Terminal Style -->
-      <div class="fade-in fade-in-d2" aria-hidden="true">
-        <div class="profile-card" role="complementary" aria-label="Profile summary">
-
-          <!-- Titlebar -->
-          <div class="card-titlebar">
-            <div class="card-dot card-dot-r"></div>
-            <div class="card-dot card-dot-y"></div>
-            <div class="card-dot card-dot-g"></div>
-            <span class="card-filename">musab-raza.json</span>
+      <!-- Profile Card -->
+       <div class="profile-card">
+        <div class="card-titlebar">
+          <div class="card-dot card-dot-r"></div>
+          <div class="card-dot card-dot-y"></div>
+          <div class="card-dot card-dot-g"></div>
+          <span class="card-filename">profile.js</span>
+        </div>
+        <div class="card-body">
+          <div class="card-code">
+            <div class="code-line">
+              <span class="code-ln">1</span>
+              <span class="code-key">const</span> <span class="code-op">=</span> <span class="code-lime">developer</span> <span class="code-op">=</span> <span class="code-op">{</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">2</span>
+              <span class="code-key">  name:</span> <span class="code-str">"Musab Raza"</span><span class="code-op">,</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">3</span>
+              <span class="code-key">  skills:</span> <span class="code-op">[</span><span class="code-str">"HTML"</span><span class="code-op">,</span> <span class="code-str">"CSS"</span><span class="code-op">,</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">4</span>
+              <span class="code-key">    </span><span class="code-str">"JavaScript"</span><span class="code-op">,</span> <span class="code-str">"React"</span><span class="code-op">,</span> <span class="code-str">"Tailwind"</span><span class="code-op">],</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">5</span>
+              <span class="code-key">  passion:</span> <span class="code-str">"Building smooth UI"</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">6</span>
+              <span class="code-op">};</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">7</span>
+              <span class="code-comment">// Always learning</span>
+            </div>
+            <div class="code-line">
+              <span class="code-ln">8</span>
+              <span class="code-op">></span> <span class="cursor"></span>
+            </div>
           </div>
-
-          <!-- Body -->
-          <div class="card-body">
-
-            <!-- Avatar + meta -->
-            <div class="card-avatar-row">
-              <div class="card-avatar">
-                <img src="./Assets/pic.jpg" alt="Musab Raza"
-                  onerror="this.outerHTML='<div class=\'card-avatar-initials\'>MR</div>'" />
-              </div>
-              <div class="card-meta">
-                <!-- <div class="card-meta-name">Musab Raza</div> -->
-                <div class="card-meta-name">@MusabUmair28</div>
-                <!-- <div class="card-status"><span class="card-status-dot"></span>Open to work</div> -->
-              </div>
+          <div class="card-divider"></div>
+          <div class="card-tags">
+            <span class="card-tag">HTML</span>
+            <span class="card-tag">CSS</span>
+            <span class="card-tag">JavaScript</span>
+            <span class="card-tag">React</span>
+            <span class="card-tag">Tailwind</span>
+            <span class="card-tag">Frontend</span>
+          </div>
+          <div class="card-stats">
+            <div class="card-stat">
+              <span class="card-stat-val">15+</span>
+              <span class="card-stat-lbl">Projects</span>
             </div>
-
-            <div class="card-divider"></div>
-
-            <!-- Code block -->
-            <div class="card-code">
-              <div class="code-line"><span class="code-ln">1</span><span class="code-muted">{</span></div>
-              <div class="code-line"><span class="code-ln">2</span><span style="padding-left:12px"><span class="code-key">"role"</span><span class="code-op">:</span> <span class="code-str">"Frontend Developer"</span><span class="code-muted">,</span></span></div>
-              <div class="code-line"><span class="code-ln">3</span><span style="padding-left:12px"><span class="code-key">"location"</span><span class="code-op">:</span> <span class="code-str">"Karachi, PK"</span><span class="code-muted">,</span></span></div>
-              <div class="code-line"><span class="code-ln">4</span><span style="padding-left:12px"><span class="code-key">"learning"</span><span class="code-op">:</span> <span class="code-lime">"SMIT"</span><span class="code-muted">,</span></span></div>
-              <div class="code-line"><span class="code-ln">5</span><span style="padding-left:12px"><span class="code-key">"status"</span><span class="code-op">:</span> <span class="code-lime">"available"</span><span class="code-muted">,</span></span></div>
-              <div class="code-line"><span class="code-ln">6</span><span style="padding-left:12px"><span class="code-comment">// building cool things</span></span></div>
-              <div class="code-line" id="typing-line"><span class="code-ln">7</span><span style="padding-left:12px"><span class="code-key">"passion"</span><span class="code-op">:</span> <span class="code-str" id="typed-text">""</span><span class="cursor"></span></span></div>
-              <div class="code-line"><span class="code-ln">8</span><span class="code-muted">}</span></div>
+            <div class="card-stat">
+              <span class="card-stat-val">2+</span>
+              <span class="card-stat-lbl">Years</span>
             </div>
-
-            <div class="card-divider"></div>
-
-            <!-- Tags -->
-            <div class="card-tags">
-              <span class="card-tag">React</span>
-              <span class="card-tag">JavaScript</span>
-              <span class="card-tag">Tailwind</span>
-              <span class="card-tag">CSS</span>
-              <span class="card-tag">HTML</span>
-            </div>
-
-            <!-- Stats -->
-            <div class="card-stats">
-              <div class="card-stat">
-                <span class="card-stat-val">15+</span>
-                <span class="card-stat-lbl">Live Projects</span>
-              </div>
-              <div class="card-stat">
-                <span class="card-stat-val">2+</span>
-                <span class="card-stat-lbl">Years</span>
-              </div>
-            </div>
-
-            <!-- Socials -->
-            <div class="card-socials">
-              <a class="card-social" href="https://github.com/MusabUmair28" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-              <a class="card-social" href="https://www.linkedin.com/in/musab-raza-96106a399/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-              <a class="card-social" href="https://www.instagram.com/musab_umair129/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-              <a class="card-social" href="https://www.facebook.com/people/Musab-Raza/pfbid0nisP15VZ9PH6yrs4Lefiz6LUbybXGNJ8w3W4U3p2a8zbh57GKfnW943bN3B6mqrbl/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-            </div>
-
+          </div>
+          <div class="card-socials">
+            <a class="card-social" href="https://github.com/MusabUmair28" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a class="card-social" href="https://www.linkedin.com/in/musab-raza-96106a399/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a class="card-social" href="https://www.instagram.com/musab_umair129/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="card-social" href="https://www.facebook.com/people/Musab-Raza/pfbid0nisP15VZ9PH6yrs4Lefiz6LUbybXGNJ8w3W4U3p2a8zbh57GKfnW943bN3B6mqrbl/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
           </div>
         </div>
+      </div>
       </div>
     </div>
   </main>
